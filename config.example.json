@@ -1,0 +1,12 @@
+{
+  "video_root": "D:\\Videos\\cat-catch",
+  "engine": "D:\\PotPlayer\\Engine\\Faster-Whisper-XXL\\faster-whisper-xxl.exe",
+  "model": "D:\\PotPlayer\\Model\\faster-whisper-large-v3-turbo",
+  "language": "auto",
+  "source_language": "auto",
+  "target_language": "Simplified Chinese",
+  "deepseek_model": "deepseek-flash",
+  "api_key_file": "deepseek_api_key.txt",
+  "github_repo": "Hel10o/media-library",
+  "publish": true
+}
